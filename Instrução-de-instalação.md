@@ -1,4 +1,4 @@
-# Intrução de instalação
+# Instrução de instalação
 
 A instalação dos componentes deve ser feita da seguinte forma:
 ## Acelerometro:
