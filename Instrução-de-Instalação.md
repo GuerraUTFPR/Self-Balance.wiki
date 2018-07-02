@@ -1,14 +1,15 @@
-# Instrução de instalação
+# Robô Equilibrista
+## Instrução de instalação
 
 A instalação dos componentes deve ser feita da seguinte forma:
-## Acelerometro:
+### Acelerometro:
     Pino VCC conectado a porta de 5V do Arduino.
     Pino GND conectado a porta GND do Arduino.
     Pino SCL conectado a porta A5 do Arduino.
     Pino SDA conectado a porta A4 do Arduino.
     Pino INT conectado a porta digital 2 do Arduino.
     
-## Ponte H
+### Ponte H
     Pino B-1A conectado a porta digital 3 do Arduino.
     Pino B-1B conectado a porta digital 9 do Arduino.
     Pino GND conectado ao polo negativo da fonte de alimentação.
