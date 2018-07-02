@@ -7,5 +7,5 @@ O Robô Self-Balance é um robô contendo apenas duas rodas, sua finalidade é s
 As Seções a seguir contemplam os seguintes tópicos:
 
   - [Componentes utilizados](https://github.com/GuerraUTFPR/Self-Balance/wiki/Componentes-Utilizados)
-  - [Instrução de instalação](https://github.com/GuerraUTFPR/Self-Balance/wiki/Intru%C3%A7%C3%A3o-de-instala%C3%A7%C3%A3o)
+  - [Instrução de instalação](https://github.com/GuerraUTFPR/Self-Balance/wiki/Instru%C3%A7%C3%A3o-de-instala%C3%A7%C3%A3o)
   - [Instrução de configuração](https://github.com/GuerraUTFPR/Self-Balance/wiki/Instru%C3%A7%C3%A3o-de-Configura%C3%A7%C3%A3o)
