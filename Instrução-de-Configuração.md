@@ -1,5 +1,6 @@
-  
-# Instrução de Configuração
+# Robô Equilibrista
+
+### Instrução de Configuração
 
 O arquivo PID.ino contém variáveis que é possível editar para um funcionamento correto do robô. Essa alteração é feita de acordo com a construção e alimentação do robô.
 
