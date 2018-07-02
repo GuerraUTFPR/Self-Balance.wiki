@@ -1,6 +1,6 @@
 # Robô equilibrista
 
-### Componentes utilizados:
+## Componentes utilizados:
 * 1x Arduino Genuíno UNO
 * 2x Motores DC
 * 1x Acelerômetro MPU6050
