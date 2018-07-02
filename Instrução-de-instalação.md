@@ -17,4 +17,6 @@ A instalação dos componentes deve ser feita da seguinte forma:
     Pino A-1B conectado a porta digital 10 do Arduino.
     Motores devem ser conectados a saída da ponte H.
     É necessário ligar um GND em comum com a ponte H e o Arduino.
+
+![N|Solid](https://image.ibb.co/cWG8Zy/Desenho_sem_t_tulo.jpg)
   
